@@ -1,0 +1,31 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #111; /* Dark stadium background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden; /* Stops scrolling */
+}
+
+#gameCanvas {
+    background-color: #388e3c; /* Grass green */
+    border: 4px solid #ffffff;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+#gameCanvas {
+    touch-action: none; /* Disables all browser gestures like pull-to-refresh */ 
+}
+#gameCanvas {
+    /* This creates a striped grass pattern using CSS gradients */
+    background: repeating-linear-gradient(
+        90deg,
+        #388e3c,
+        #388e3c 50px,
+        #2e7d32 50px,
+        #2e7d32 100px
+    );
+    border: 5px solid white;
+    touch-action: none;
+}
